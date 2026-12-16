@@ -18,12 +18,15 @@ class Solution {
         if(n==0){
             return NULL;
         }
+        //creating the head node at first
         Node* newnode=new Node(arr[0]);
-        Node* curr=newnode;
+        Node* head=newnode;
         for(int i=1;i<n;i++){
-            curr->next=new Node(arr[i]);
-            curr=curr->next;
+            head->next=new Node(arr[i]);
+            head=head->next;
+        }
+        return newnode;
+        
     }
-    return newnode;
-    }
+    //since whole ll is asked store head in another var
 };
