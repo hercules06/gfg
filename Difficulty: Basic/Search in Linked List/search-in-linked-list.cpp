@@ -14,14 +14,14 @@ class Solution {
   public:
     bool searchKey(Node* head, int key) {
         // Code here
-        Node* temp=head;
-        while(temp!=NULL){
-            if(temp->data==key){
+        bool isfound=false;
+        while(head!=NULL){
+            if(head->data==key){
                 return true;
-            }
-            temp=temp->next;
-            
-        }
+            }else{
+            head=head->next;
+        }}
         return false;
+        
     }
 };
